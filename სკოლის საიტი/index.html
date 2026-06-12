@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>სკოლის საიტი</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header> 
+    <div class="container">
+      <nav>
+        <ul>
+          <li><a href="#home">მთავარი</a></li>
+          <li><a href="#classes">კლასები</a></li>
+          <li><a href="#bells">ზარის განრიგი</a></li>
+          <li><a href="#photos">ფოტოები</a></li>
+          <li><a href="#teachers">მასწავლებლები</a></li>
+          <li><a href="#contact">კონტაქტი</a></li>
+        </ul>
+        <button id="modeToggle" class="mode-btn">🌙</button>
+       
+      </nav>
+    </div>
+  </header>
+ 
+  <main class="container">
+    <section id="home" class="hero">
+      <h1>მოგესალმებით ჩვენს სკოლაში</h1>
+      <div class="photo-placeholder">📷 მთავარი ფოტოს ადგილი</div>
+    </section>
+
+    </section>
+<section id="classes" class="section">
+  <h2>კლასები
+
+   <p><button onclick="location.href='classes.html'" class="classes-btn-inline">
+  კლასების გვერდზე გადასვლა </button></p>
+
+  </h2>
+  </div>
+</section>
+
+   <section id="bells" class="section">
+  <h2>ზარების განრიგი</h2>
+
+  <h4>II–XII კლასები</h4>
+  <table class="table">
+    <tr>
+      <th>ზარი</th>
+      <th>დაწყება</th>
+      <th>დასასრული</th>
+    </tr>
+    <tr><td>I</td><td>09:00</td><td>09:45</td></tr>
+    <tr><td>II</td><td>09:50</td><td>10:35</td></tr>
+    <tr><td>III</td><td>10:40</td><td>11:25</td></tr>
+    <tr><td>IV</td><td>11:35</td><td>12:20</td></tr>
+    <tr><td>V</td><td>12:25</td><td>13:10</td></tr>
+    <tr><td>VI</td><td>13:15</td><td>14:00</td></tr>
+    <tr><td>VII</td><td>14:05</td><td>14:50</td></tr>
+  </table>
+
+  <h4 class="mt">I კლასი</h4>
+  <table class="table">
+    <tr>
+      <th>ზარი</th>
+      <th>დაწყება</th>
+      <th>დასასრული</th>
+    </tr>
+    <tr><td>I</td><td>09:00</td><td>09:35</td></tr>
+    <tr><td>II</td><td>09:45</td><td>10:20</td></tr>
+    <tr><td>III</td><td>10:35</td><td>11:10</td></tr>
+    <tr><td>IV</td><td>11:20</td><td>11:55</td></tr>
+    <tr><td>V</td><td>12:05</td><td>12:40</td></tr>
+    <tr><td>VI</td><td>12:55</td><td>13:30</td></tr>
+  </table>
+</section>
+
+
+    <section id="photos" class="section">
+      <h2>სკოლის ფოტოები</h2>
+      <div class="photo-grid">
+        <div class="photo-placeholder">📷 ფოტო #1</div>
+        <div class="photo-placeholder">📷 ფოტო #2</div>
+        <div class="photo-placeholder">📷 ფოტო #3</div>
+      </div>
+    </section>
+
+    <section id="teachers" class="section">
+      <h2>დირექტორი და მანდატურები</h2>
+      <div class="teacher-list">
+        <div class="teacher-card"> დირექტორი ნინო მორგოშია — საკონტაქტო ინფორმაცია</div>
+        <div class="teacher-card"> მანდატური ნატო ქოროსანიძე — საკონტაქტო ინფორმაცია</div>
+        <div class="teacher-card"> მანდატური მარინა გვარი — საკონტაქტო ინფორმაცია</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>საკონტაქტო</h2>
+      <div class="photo-placeholder">📩 საკონტაქტო ბლოკის ადგილი</div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-menu">
+      <div class="footer-logo">
+        <img src="logo/სკოლის ლოგო.png"width="80" height="80">
+      </div>
+    
+      <div>
+        <a href="#home" style="color:inherit;margin-right:8px">მთავარი</a>
+        <a href="#services" style="color:inherit;margin-right:8px">სერვისები</a>
+        <a href="#contact" style="color:inherit">კონტაქტი</a>
+      </div>
+      <small>© 2025 ყველა უფლება დაცულია</small>
+    </div>
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById('modeToggle');
+    toggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('light-mode');
+      document.body.classList.toggle('dark-mode');
+      toggleBtn.textContent = document.body.classList.contains('dark-mode') ? '🌙' : '☀️';
+    });
+  </script>
+</body>
+</html>

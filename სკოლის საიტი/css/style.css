@@ -1,0 +1,229 @@
+/* ====== ძირითადი სტილები ====== */
+:root {
+  --bg-dark: #0a1f1a;
+  --card-dark: #0d2a22;
+  --accent: #1abc9c;
+  --muted: #9cc3b5;
+  --glass: rgba(255, 255, 255, 0.06);
+
+  --bg-light: #e9f8f0;
+  --card-light: #ffffff;
+  --text-light: #0a1f1a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--bg-dark);
+  color: #eaf5f0;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+/* ====== დღის რეჟიმი ====== */
+body.light-mode {
+  background: var(--bg-light);
+  color: var(--text-light);
+}
+
+body.light-mode header {
+  background: linear-gradient(180deg, #e0f5ea, #c8e6d6);
+  border-bottom: 1px solid #a3d4b3;
+}
+
+body.light-mode .card,
+body.light-mode select,
+body.light-mode .teacher-card {
+  background: var(--card-light);
+  color: var(--text-light);
+  border-color: #d9ede2;
+}
+
+/* ====== ჰედერი ====== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.2));
+  border-bottom: 1px solid var(--glass);
+  backdrop-filter: blur(5px);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 18px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: inherit;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+nav a:hover {
+  background: var(--glass);
+}
+
+/* ====== გადამრთველი ღილაკი ====== */
+.mode-btn {
+  background: transparent;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.mode-btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* ====== მთავარი ბლოკები ====== */
+.hero {
+  padding: 50px 0;
+  text-align: center;
+}
+
+.photo-placeholder {
+  width: 100%;
+  height: 300px;
+  border: 2px dashed var(--muted);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: var(--muted);
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 28px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.hero button:hover {
+  background: #159d82;
+}
+
+/* ====== Dropdown ====== */
+.dropdown select {
+    text-align: center;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: var(--card-dark);
+  color: #fff;
+  border: 1px solid var(--glass);
+}
+
+body.light-mode .dropdown select {
+  background: #f9fdfb;
+  color: var(--text-light);
+}
+
+/* ====== ცხრილი ====== */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.table th,
+.table td {
+  border: 1px solid var(--glass);
+  padding: 10px;
+  text-align: center;
+}
+
+/* ====== ფოტოები ====== */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.photo-placeholder {
+  height: 150px;
+}
+
+/* ====== მასწავლებლები ====== */
+.teacher-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.teacher-card {
+  background: var(--card-dark);
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid var(--glass);
+}
+
+/* ====== ფუტერი ====== */
+footer {
+  margin-top: 40px;
+  padding: 20px 0;
+  background: linear-gradient(180deg, #0c271f, #081a14);
+  color: var(--muted);
+  transition: background 0.3s ease;
+}
+
+body.light-mode footer {
+  background: linear-gradient(180deg, #d8f2e3, #c7e7d6);
+  color: #2e4639;
+}
+
+.footer-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+
+/* ====== კლასების ღილაკი სექციის ქვეშ ====== */
+.classes-btn-inline {
+  display: inline-block;
+  background-color: var(--accent); /* მუქი მწვანე */
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 10px 0 20px 0; /* დაშორება სათაურისა და dropdown-ის */
+  transition: all 0.2s ease;
+}
